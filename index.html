@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品展示中心</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="info">
+            <h1>产品展示中心</h1>
+            <div id="controls">
+                <select id="productSelect">
+                    <option value="watch">智能手表</option>
+                    <option value="phone">智能手机</option>
+                    <option value="headphone">耳机</option>
+                    <option value="laptop">笔记本电脑</option>
+                </select>
+                <button id="rotateBtn">自动旋转</button>
+                <button id="arBtn">AR模式</button>
+                <button id="shareBtn">分享</button>
+            </div>
+            <div id="hotspots">
+                <h3>产品亮点</h3>
+                <ul id="featureList"></ul>
+            </div>
+        </div>
+        <canvas id="canvas"></canvas>
+        <div id="tooltip"></div>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
